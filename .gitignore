@@ -1,1 +1,10 @@
 *.zip
+# 병원 자료는 저장소에 올리지 않는다(공개 저장소)
+*.xls
+*.xlsx
+*.csv
+*.numbers
+*.pdf
+.DS_Store
+.wrangler/
+.dev.vars
