@@ -9,8 +9,8 @@
   --ink: #191f28;        /* grey900 */
   --grey700: #333d4b;
   --grey600: #4e5968;
-  --grey500: #6b7684;
-  --grey400: #8b95a1;
+  --grey500: #56616f;
+  --grey400: #5f6b7a;
   --grey300: #b0b8c1;
   --grey200: #d1d6db;
   --grey100: #e5e8eb;
@@ -19,7 +19,7 @@
   --line: var(--grey100);
   --accent: var(--toss-blue);
   --accent-strong: var(--toss-blue-dark);
-  --red: #f04452;
+  --red: #f04452;--red-ink:#C42A3A;
   --green: #15803d;
   --sel: #eff5ff;
   --sel-strong: #dce9ff;
@@ -94,7 +94,7 @@ input {
 
 .eyebrow {
   margin: 0 0 6px;
-  color: var(--accent);
+  color: var(--accent-strong);
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0;
@@ -153,7 +153,7 @@ input {
   margin-bottom: 12px;
   border-radius: 18px;
   background: var(--toss-blue-soft);
-  color: var(--accent);
+  color: var(--accent-strong);
   font-size: 30px;
   font-weight: 500;
   line-height: 1;
@@ -405,7 +405,7 @@ td {
 }
 
 .stats-table .return-row td {
-  color: var(--red);
+  color: var(--red-ink);
 }
 
 /* ===== sheet panel ===== */
@@ -515,7 +515,7 @@ td {
 }
 
 .negative {
-  color: var(--red);
+  color: var(--red-ink);
   font-weight: 700;
 }
 
@@ -615,7 +615,7 @@ td {
 
 .drug-button em {
   flex: 0 0 auto;
-  color: var(--accent);
+  color: var(--accent-strong);
   font-style: normal;
   font-weight: 800;
 }
